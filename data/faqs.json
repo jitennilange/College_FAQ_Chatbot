@@ -1,0 +1,335 @@
+
+[
+    {
+        "question": "What is the name of the college?",
+        "answer": "The college name is Rajiv Gandhi Polytechnic, Udgir."
+    },
+    {
+        "question": "Where is the college located?",
+        "answer": "The college is located at Bodhan Nagar, Jalkot Road, Udgir, District Latur, Maharashtra - 413517."
+    },
+    {
+        "question": "When was the college established?",
+        "answer": "Rajiv Gandhi Polytechnic was established in 2009."
+    },
+    {
+        "question": "Is the college approved by AICTE?",
+        "answer": "Yes, the institute is approved by AICTE, New Delhi."
+    },
+    {
+        "question": "Which university or board is the college affiliated to?",
+        "answer": "The college is affiliated to Maharashtra State Board of Technical Education (MSBTE), Mumbai."
+    },
+    {
+        "question": "What is the DTE code of the college?",
+        "answer": "The DTE code of Rajiv Gandhi Polytechnic is 2186."
+    },
+    {
+        "question": "What is the MSBTE code of the college?",
+        "answer": "The MSBTE code of the college is 1160."
+    },
+    {
+        "question": "Which engineering branches are available?",
+        "answer": "The college offers Computer, Civil, Mechanical, Electrical, and Electronics and Telecommunication Engineering."
+    },
+    {
+        "question": "Is Computer Engineering available?",
+        "answer": "Yes, Computer Engineering is available at Rajiv Gandhi Polytechnic, Udgir."
+    },
+    {
+        "question": "Is Civil Engineering available?",
+        "answer": "Yes, Civil Engineering is available at the college."
+    },
+    {
+        "question": "Is Mechanical Engineering available?",
+        "answer": "Yes, Mechanical Engineering is available at the college."
+    },
+    {
+        "question": "Is Electrical Engineering available?",
+        "answer": "Yes, Electrical Engineering is available at the college."
+    },
+    {
+        "question": "Is Electronics and Telecommunication available?",
+        "answer": "Yes, Electronics and Telecommunication Engineering is available at the college."
+    },
+    {
+        "question": "What is the college phone number?",
+        "answer": "The official website lists the contact number as +91 8448440301."
+    },
+    {
+        "question": "What is the college email address?",
+        "answer": "You can contact the college at principal.rgpoly@thegspm.in."
+    },
+    {
+        "question": "What is the college website?",
+        "answer": "The official website is https://rg-polytechnic.in/."
+    },
+    {
+        "question": "What is the name of the college trust?",
+        "answer": "The college is managed by Gunai Shikshan Prasarak Mandal (GSPM)."
+    },
+    {
+        "question": "Does the college have a placement cell?",
+        "answer": "Yes, the college has a Training and Placement Cell that helps students with industry exposure, interviews, and placement activities."
+    },
+    {
+        "question": "Which board conducts diploma examinations?",
+        "answer": "Diploma examinations are conducted by Maharashtra State Board of Technical Education (MSBTE), Mumbai."
+    },
+    {
+        "question": "What is MSBTE?",
+        "answer": "MSBTE stands for Maharashtra State Board of Technical Education."
+    },
+    {
+        "question": "When are semester examinations conducted?",
+        "answer": "Semester examination schedules are published by MSBTE. Students should check the official MSBTE website."
+    },
+    {
+        "question": "Where can I find the examination timetable?",
+        "answer": "You can check the examination timetable on the official MSBTE website: https://msbte.ac.in/."
+    },
+    {
+        "question": "Where can I download the hall ticket?",
+        "answer": "Students can access examination hall ticket information through the official MSBTE portal."
+    },
+    {
+        "question": "How can I check my MSBTE result?",
+        "answer": "You can check your diploma examination result through the official MSBTE result portal."
+    },
+    {
+        "question": "What should I do if there is an error in my result?",
+        "answer": "Contact your college examination section and follow the official MSBTE result correction procedure."
+    },
+    {
+        "question": "What is a backlog subject?",
+        "answer": "A backlog subject is a subject that a student has not successfully cleared in an examination."
+    },
+    {
+        "question": "What is a revaluation?",
+        "answer": "Revaluation is the process of requesting a review of an examination result according to MSBTE rules."
+    },
+    {
+        "question": "Can I apply for photocopy of my answer sheet?",
+        "answer": "Students can apply for an answer-sheet photocopy according to the current MSBTE rules and deadlines."
+    },
+    {
+        "question": "What is an internal assessment?",
+        "answer": "Internal assessment evaluates student performance through activities such as assignments, tests, practical work, and other academic tasks."
+    },
+    {
+        "question": "What is a practical examination?",
+        "answer": "A practical examination evaluates a student's practical knowledge and technical skills in a subject."
+    },
+    {
+        "question": "What is a K Scheme diploma?",
+        "answer": "K Scheme is an MSBTE diploma curriculum scheme. Students should refer to the official MSBTE syllabus for subject details."
+    },
+    {
+        "question": "Does the college have a library?",
+        "answer": "For library facilities, book availability, and library timings, contact the college library department."
+    },
+    {
+        "question": "What are the library timings?",
+        "answer": "Please contact the college library department for current library timings."
+    },
+    {
+        "question": "Can students borrow books from the library?",
+        "answer": "Students can check the library book borrowing rules with the librarian."
+    },
+    {
+        "question": "Does the college have computer laboratories?",
+        "answer": "For information about computer laboratories and available equipment, contact the respective department."
+    },
+    {
+        "question": "Does the college provide internet facilities?",
+        "answer": "Please contact the college office to know about internet facilities available on campus."
+    },
+    {
+        "question": "Are sports facilities available?",
+        "answer": "Contact the college sports department for information about available sports facilities."
+    },
+    {
+        "question": "Does the college provide hostel facilities?",
+        "answer": "Please contact the college office to confirm hostel availability, accommodation, and fees."
+    },
+    {
+        "question": "Is a canteen available in the college?",
+        "answer": "Please contact the college office for information about canteen facilities."
+    },
+    {
+        "question": "Does the college have a Training and Placement Cell?",
+        "answer": "Yes, the college has a Training and Placement Cell. Contact the department for current placement activities."
+    },
+    {
+        "question": "Does the college provide internship opportunities?",
+        "answer": "Students can contact their department and Training and Placement Cell for internship guidance and opportunities."
+    },
+    {
+        "question": "Does the college arrange industrial visits?",
+        "answer": "For information about industrial visits, contact your respective department."
+    },
+    {
+        "question": "How can I get a bonafide certificate?",
+        "answer": "Contact the college office to request a bonafide certificate and learn about the required documents."
+    },
+    {
+        "question": "How can I get a leaving certificate?",
+        "answer": "Contact the college office and follow the official procedure for obtaining a leaving certificate."
+    },
+    {
+        "question": "How can I contact the college?",
+        "answer": "You can visit the official website https://rg-polytechnic.in/ or contact the college at +91 8448440301."
+    },
+    {
+        "question": "How can I apply for a scholarship?",
+        "answer": "Students can check eligibility and apply through the official MahaDBT portal: https://mahadbt.maharashtra.gov.in/."
+    },
+    {
+        "question": "What are the college timings?",
+        "answer": "For the latest college timings, please contact Rajiv Gandhi Polytechnic, Udgir college office."
+    },
+    {
+        "question": "What is the admission process?",
+        "answer": "Students can apply for diploma admission through the Maharashtra State admission process. For details, visit the official Maharashtra CET Cell website or contact Rajiv Gandhi Polytechnic, Udgir."
+    },
+    {
+        "question": "How many branches are available in the college?",
+        "answer": "Rajiv Gandhi Polytechnic, Udgir offers diploma branches in Computer Engineering, Civil Engineering, Mechanical Engineering, Electrical Engineering, and Electronics and Telecommunication Engineering."
+    },
+    {
+        "question": "Is Computer Engineering available in the college?",
+        "answer": "Yes, Computer Engineering is one of the diploma branches offered at Rajiv Gandhi Polytechnic, Udgir."
+    },
+    {
+        "question": "Is Civil Engineering available in the college?",
+        "answer": "Yes, Civil Engineering is one of the diploma branches offered at the college."
+    },
+    {
+        "question": "Is Mechanical Engineering available in the college?",
+        "answer": "Yes, Mechanical Engineering is one of the diploma branches offered at the college."
+    },
+    {
+        "question": "Is Electrical Engineering available in the college?",
+        "answer": "Yes, Electrical Engineering is one of the diploma branches offered at the college."
+    },
+    {
+        "question": "Is Electronics and Telecommunication Engineering available?",
+        "answer": "Yes, Electronics and Telecommunication Engineering is one of the diploma branches offered at the college."
+    },
+    {
+        "question": "What is the college DTE code?",
+        "answer": "The DTE code of Rajiv Gandhi Polytechnic, Udgir is 2186."
+    },
+    {
+        "question": "What is the college MSBTE code?",
+        "answer": "The MSBTE code of Rajiv Gandhi Polytechnic, Udgir is 1160."
+    },
+    {
+        "question": "Which scheme is followed by the college?",
+        "answer": "The diploma curriculum is governed by MSBTE. Please check the official MSBTE website for the applicable scheme and syllabus."
+    },
+    {
+        "question": "Where can I download the diploma syllabus?",
+        "answer": "You can check and download the diploma syllabus from the official MSBTE website: https://msbte.ac.in/."
+    },
+    {
+        "question": "Does the college conduct practical sessions?",
+        "answer": "Diploma education includes practical learning. Contact your respective department for the practical timetable and details."
+    },
+    {
+        "question": "Are project activities conducted in the college?",
+        "answer": "Diploma students work on academic projects as part of their curriculum. Contact your department for project guidelines."
+    },
+    {
+        "question": "How can I get internship guidance?",
+        "answer": "Contact your department or the Training and Placement Cell for internship guidance and available opportunities."
+    },
+    {
+        "question": "Where is Rajiv Gandhi Polytechnic located?",
+        "answer": "Rajiv Gandhi Polytechnic is located at Bodhan Nagar, Jalkot Road, Udgir, Latur, Maharashtra - 413517."
+    },
+    {
+        "question": "Who manages Rajiv Gandhi Polytechnic?",
+        "answer": "Rajiv Gandhi Polytechnic, Udgir is managed by Gunai Shikshan Prasarak Mandal (GSPM)."
+    },
+    {
+        "question": "What is the official website of the college?",
+        "answer": "The official website of Rajiv Gandhi Polytechnic, Udgir is https://rg-polytechnic.in/."
+    },
+    {
+        "question": "What is the official email address of the college?",
+        "answer": "You can contact the college through principal.rgpoly@thegspm.in."
+    },
+    {
+        "question": "What is the contact number of the college?",
+        "answer": "You can contact Rajiv Gandhi Polytechnic, Udgir at +91 8448440301."
+    },
+    {
+        "question": "How can I contact the principal?",
+        "answer": "For communication with the principal, contact the college office or email principal.rgpoly@thegspm.in."
+    },
+    {
+        "question": "Where can I get a bonafide certificate?",
+        "answer": "Contact the college office to apply for a bonafide certificate."
+    },
+    {
+        "question": "How can I get my transfer certificate?",
+        "answer": "Contact the college office for the procedure and required documents for a transfer certificate."
+    },
+    {
+        "question": "Whom should I contact for academic problems?",
+        "answer": "For academic problems, contact your class teacher, subject teacher, or respective department."
+    },
+    {
+        "question": "Whom should I contact for examination problems?",
+        "answer": "For examination-related problems, contact the college examination section."
+    },
+    {
+        "question": "How can I know about college events?",
+        "answer": "For information about college events and activities, check college notices or contact the college office."
+    },
+    {
+        "question": "Does the college provide placement guidance?",
+        "answer": "The college has a Training and Placement Cell. Contact the cell for information about placement guidance and activities."
+    },
+    {
+        "question": "What is the minimum attendance required?",
+        "answer": "Students must follow the attendance requirements prescribed by MSBTE and college rules. Contact your department for details."
+    },
+    {
+        "question": "Are assignments given to students?",
+        "answer": "Assignments are part of academic learning. Contact your subject teacher for assignment details and submission dates."
+    },
+    {
+        "question": "How can I get my academic timetable?",
+        "answer": "Students can get their academic timetable from their respective department or college notice board."
+    },
+    {
+        "question": "Does the college organize technical events?",
+        "answer": "For information about technical events, workshops, and activities, check college notices or contact your department."
+    },
+    {
+        "question": "Are workshops conducted in the college?",
+        "answer": "For details about workshops and technical training programs, contact your respective department."
+    },
+    {
+        "question": "How can I participate in college activities?",
+        "answer": "Students can participate in college activities by contacting the event coordinators or respective department."
+    },
+    {
+        "question": "Does the college provide industrial training?",
+        "answer": "For information about industrial training requirements and opportunities, contact your department or Training and Placement Cell."
+    },
+    {
+        "question": "How can I get my exam timetable?",
+        "answer": "Check the official MSBTE website or contact the college examination section for the latest timetable."
+    },
+    {
+        "question": "What should I do if I lose my college ID card?",
+        "answer": "Contact the college office to report the lost ID card and ask about the replacement procedure."
+    },
+    {
+        "question": "How can I pay college fees?",
+        "answer": "Contact the college accounts office for current fee payment methods, deadlines, and instructions."
+    }
+]

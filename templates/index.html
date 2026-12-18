@@ -1,0 +1,106 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>College FAQ Chatbot</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+</head>
+<body>
+
+<div class="app-layout">
+
+    <!-- Main Chatbot -->
+    <div class="container">
+
+        <header class="main-header">
+            <div class="college-logo">
+                <img src="{{ url_for('static', filename='college-logo.webp') }}"
+                     alt="Rajiv Gandhi Polytechnic Logo">
+            </div>
+
+            <div class="header-text">
+                <h1>Rajiv Gandhi Polytechnic</h1>
+                <p>College FAQ Assistant</p>
+                <span class="status">● Online Assistant</span>
+            </div>
+
+            <button id="clearButton" onclick="clearChat()">Clear Chat</button>
+            <button id="themeToggle" onclick="toggleDarkMode()">🌙 Dark Mode</button>
+            
+        </header>
+
+        <div class="suggestions">
+            <p>Suggested Questions:</p>
+            <button onclick="askQuestion('What are the college timings?')">College Timings</button>
+            <button onclick="askQuestion('Which courses are available?')">Courses</button>
+            <button onclick="askQuestion('What is the admission process?')">Admission</button>
+            <button onclick="askQuestion('How can I check my results?')">Results</button>
+        </div>
+
+        <div class="voice-controls">
+            <button onclick="speakLastAnswer()">🔊 Speak Last Answer</button>
+            <button onclick="stopSpeaking()">🔇 Stop</button>
+        </div>
+
+        <div class="chat-box" id="chatBox">
+            <div class="bot-message">
+                Hello! Welcome to College FAQ Chatbot.
+                How can I help you today?
+            </div>
+        </div>
+
+        <div class="input-area">
+            <input type="text" id="userInput"
+                   placeholder="Type your question here..."
+                   autocomplete="off">
+
+            <button id="micButton" onclick="startVoiceInput()">🎤</button>
+            <button id="sendButton" onclick="sendMessage()">Send</button>
+        </div>
+
+        <footer>
+            <p>Powered by Python, Flask & NLP</p>
+        </footer>
+
+    </div>
+
+    <!-- FAQ Sidebar -->
+    <aside class="faq-sidebar">
+
+        <div id="categoryList">
+
+            <h2>Explore FAQ Categories</h2>
+            <p>Select a category to explore questions.</p>
+
+            <button onclick="showCategory('admission')">🎓 Admission</button>
+            <button onclick="showCategory('courses')">💻 Courses & Departments</button>
+            <button onclick="showCategory('fees')">💰 Fees & Scholarships</button>
+            <button onclick="showCategory('exams')">📝 Examination & Results</button>
+            <button onclick="showCategory('facilities')">🏫 College Facilities</button>
+            <button onclick="showCategory('placement')">💼 Training & Placement</button>
+            <button onclick="showCategory('contact')">📞 Contact Information</button>
+
+        </div>
+
+        <div id="categoryQuestionPanel" hidden>
+
+            <button class="back-button" onclick="goBackToCategories()">
+                ← Back to Categories
+            </button>
+
+            <h2 id="categoryTitle">Questions</h2>
+
+            <div id="categoryQuestions"></div>
+
+        </div>
+
+    </aside>
+
+</div>
+
+<script src="{{ url_for('static', filename='script.js') }}"></script>
+
+</body>
+</html>

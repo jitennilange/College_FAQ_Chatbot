@@ -1,0 +1,760 @@
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, sans-serif;
+}
+
+body {
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background: linear-gradient(135deg, #667eea, #764ba2);
+    padding: 20px;
+}
+
+.container {
+    width: 100%;
+    max-width: 550px;
+    background: white;
+    border-radius: 18px;
+    overflow: hidden;
+    box-shadow: 0 10px 35px rgba(0, 0, 0, 0.2);
+}
+
+header {
+    background: #4f46e5;
+    color: white;
+    text-align: center;
+    padding: 25px 15px;
+}
+
+header h1 {
+    font-size: 25px;
+    margin-bottom: 8px;
+}
+
+header p {
+    font-size: 14px;
+}
+
+.chat-box {
+    height: 400px;
+    padding: 20px;
+    overflow-y: auto;
+    background: #f8fafc;
+}
+
+.bot-message,
+.user-message {
+    max-width: 85%;
+    padding: 12px 15px;
+    margin-bottom: 15px;
+    border-radius: 12px;
+    line-height: 1.5;
+    font-size: 14px;
+    overflow-wrap: anywhere;
+}
+
+.bot-message {
+    background: #e0e7ff;
+    color: #1e1b4b;
+    margin-right: auto;
+}
+
+.user-message {
+    background: #4f46e5;
+    color: white;
+    margin-left: auto;
+}
+
+.input-area {
+    display: flex;
+    gap: 10px;
+    padding: 15px;
+    border-top: 1px solid #eee;
+}
+
+input {
+    flex: 1;
+    min-width: 0;
+    padding: 13px;
+    border: 1px solid #ccc;
+    border-radius: 8px;
+    outline: none;
+    font-size: 14px;
+}
+
+input:focus {
+    border-color: #4f46e5;
+}
+
+button {
+    padding: 12px 20px;
+    background: #4f46e5;
+    color: white;
+    border: none;
+    border-radius: 8px;
+    cursor: pointer;
+    font-weight: bold;
+}
+
+button:hover {
+    background: #3730a3;
+}
+
+button:disabled {
+    opacity: 0.6;
+    cursor: not-allowed;
+}
+
+footer {
+    text-align: center;
+    padding: 12px;
+    color: #777;
+    font-size: 12px;
+    background: #fff;
+}
+
+/* Suggested Questions */
+
+.suggestions {
+    padding: 15px;
+    background: #ffffff;
+    border-bottom: 1px solid #eee;
+}
+
+.suggestions p {
+    font-size: 13px;
+    font-weight: bold;
+    color: #444;
+    margin-bottom: 10px;
+}
+
+.suggestions button {
+    background: #eef2ff;
+    color: #4338ca;
+    border: 1px solid #c7d2fe;
+    padding: 8px 10px;
+    margin: 3px;
+    border-radius: 20px;
+    font-size: 12px;
+}
+
+.suggestions button:hover {
+    background: #4338ca;
+    color: white;
+}
+
+/* Clear Chat Button */
+
+#clearButton {
+    margin-top: 12px;
+    padding: 8px 16px;
+    background: #ffffff;
+    color: #4f46e5;
+    border: 1px solid #ffffff;
+    border-radius: 20px;
+    font-size: 12px;
+}
+
+#clearButton:hover {
+    background: #e0e7ff;
+}
+
+/* Mobile Responsive */
+
+@media (max-width: 500px) {
+
+    .container {
+        max-width: 100%;
+    }
+
+    header h1 {
+        font-size: 21px;
+    }
+
+    .chat-box {
+        height: 350px;
+    }
+
+    .suggestions button {
+        margin: 4px 2px;
+    }
+
+    button {
+        padding: 10px 14px;
+    }
+}
+
+/* Professional College Header */
+
+.main-header {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 20px;
+    background: linear-gradient(135deg, #4338ca, #7c3aed);
+    color: white;
+    border-radius: 15px 15px 0 0;
+}
+
+.college-logo {
+    font-size: 40px;
+    margin-right: 15px;
+}
+
+.header-text {
+    flex: 1;
+}
+
+.header-text h1 {
+    font-size: 22px;
+    margin-bottom: 5px;
+}
+
+.header-text p {
+    font-size: 14px;
+    margin-bottom: 5px;
+}
+
+.status {
+    font-size: 12px;
+    color: #bbf7d0;
+}
+
+#clearButton {
+    background: white;
+    color: #4338ca;
+    padding: 9px 15px;
+    border-radius: 20px;
+    border: none;
+    cursor: pointer;
+}
+
+.college-logo img {
+    width: 85px;
+    height: 85px;
+    object-fit: contain;
+    background: white;
+    border-radius: 50%;
+    padding: 3px;
+}
+
+/* Improved Chat Messages */
+
+.user-message {
+    background: #4f46e5;
+    color: white;
+    padding: 12px 16px;
+    border-radius: 15px 15px 2px 15px;
+    margin: 12px 0 12px auto;
+    max-width: 75%;
+    width: fit-content;
+    text-align: left;
+    overflow-wrap: anywhere;
+}
+
+.bot-message {
+    background: #e0e7ff;
+    color: #1e1b4b;
+    padding: 12px 16px;
+    border-radius: 15px 15px 15px 2px;
+    margin: 12px auto 12px 0;
+    max-width: 75%;
+    width: fit-content;
+    overflow-wrap: anywhere;
+} 
+
+/* Modern Input Area */
+
+.input-area {
+    display: flex;
+    gap: 10px;
+    padding: 15px;
+    background: white;
+    align-items: center;
+}
+
+.input-area input {
+    flex: 1;
+    padding: 13px 15px;
+    border: 1px solid #cbd5e1;
+    border-radius: 12px;
+    outline: none;
+    font-size: 14px;
+}
+
+.input-area input:focus {
+    border-color: #4f46e5;
+    box-shadow: 0 0 5px #c7d2fe;
+}
+
+.input-area button {
+    padding: 13px 18px;
+    border: none;
+    border-radius: 10px;
+    background: #4f46e5;
+    color: white;
+    cursor: pointer;
+    font-weight: bold;
+}
+
+.input-area button:hover {
+    background: #3730a3;
+}
+/* Professional Chat Window */
+
+.chat-box {
+    background: #f8fafc;
+    padding: 20px;
+    height: 380px;
+    overflow-y: auto;
+    scroll-behavior: smooth;
+}
+
+.chat-box::-webkit-scrollbar {
+    width: 6px;
+}
+
+.chat-box::-webkit-scrollbar-thumb {
+    background: #a5b4fc;
+    border-radius: 10px;
+}
+
+.chat-box::-webkit-scrollbar-track {
+    background: #f1f5f9;
+}
+
+/* FAQ Categories */
+
+.faq-categories {
+    background: #ffffff;
+    padding: 18px;
+    border-bottom: 1px solid #eee;
+}
+
+.faq-categories h3 {
+    color: #3730a3;
+    font-size: 16px;
+    margin-bottom: 12px;
+}
+
+.category-buttons {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 8px;
+}
+
+.category-buttons button {
+    background: #eef2ff;
+    color: #4338ca;
+    border: 1px solid #c7d2fe;
+    padding: 9px 13px;
+    border-radius: 20px;
+    cursor: pointer;
+    font-size: 12px;
+    transition: 0.3s;
+}
+
+.category-buttons button:hover {
+    background: #4338ca;
+    color: white;
+}
+
+#categoryQuestions {
+    padding: 15px;
+    background: #f8fafc;
+}
+
+#categoryQuestions button {
+    display: block;
+    width: 100%;
+    text-align: left;
+    margin: 7px 0;
+    padding: 11px;
+    background: white;
+    border: 1px solid #ddd;
+    border-radius: 9px;
+    cursor: pointer;
+    color: #333;
+}
+
+#categoryQuestions button:hover {
+    background: #eef2ff;
+    border-color: #6366f1;
+}
+
+
+
+/* Main Application Layout */
+
+.app-layout {
+    width: 95%;
+    max-width: 1400px;
+    min-height: 85vh;
+    margin: 30px auto;
+    display: flex;
+    align-items: stretch;
+    gap: 20px;
+}
+
+/* Main Chatbot */
+
+.app-layout .container {
+    flex: 1;
+    min-width: 0;
+    max-width: none;
+    width: auto;
+    height: 85vh;
+    margin: 0;
+    display: flex;
+    flex-direction: column;
+    overflow: hidden;
+    border-radius: 18px;
+}
+
+/* Chat Area */
+
+.app-layout .chat-box {
+    flex: 1;
+    min-height: 150px;
+    height: auto;
+}
+
+/* FAQ Sidebar */
+
+.faq-sidebar {
+    width: 320px;
+    min-width: 280px;
+    background: white;
+    border-radius: 18px;
+    padding: 22px;
+    box-shadow: 0 8px 25px rgba(0,0,0,0.12);
+    height: 85vh;
+    overflow-y: auto;
+}
+
+.faq-sidebar h2 {
+    color: #4338ca;
+    font-size: 20px;
+    margin-bottom: 10px;
+}
+
+.faq-sidebar p {
+    color: #777;
+    font-size: 13px;
+    margin-bottom: 20px;
+}
+
+/* Category Buttons */
+
+.faq-sidebar #categoryList > button {
+    width: 100%;
+    padding: 13px;
+    margin-bottom: 11px;
+    text-align: left;
+    border: 1px solid #e0e7ff;
+    border-radius: 10px;
+    background: #f5f6ff;
+    color: #3730a3;
+    font-size: 13px;
+    font-weight: 600;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.faq-sidebar #categoryList > button:hover {
+    background: #4338ca;
+    color: white;
+    transform: translateX(4px);
+}
+
+/* Back Button */
+
+.faq-sidebar .back-button {
+    background: #eef2ff;
+    color: #4338ca;
+    border: none;
+    padding: 10px 12px;
+    border-radius: 8px;
+    cursor: pointer;
+    margin-bottom: 20px;
+}
+
+/* Category Questions */
+
+#categoryQuestions button {
+    width: 100%;
+    padding: 12px;
+    margin-bottom: 10px;
+    text-align: left;
+    background: #f8fafc;
+    border: 1px solid #e2e8f0;
+    border-radius: 10px;
+    color: #333;
+    cursor: pointer;
+    font-size: 13px;
+}
+
+#categoryQuestions button:hover {
+    background: #eef2ff;
+    border-color: #6366f1;
+}
+
+/* Mobile Responsive */
+
+@media (max-width: 850px) {
+
+    .app-layout {
+        flex-direction: column;
+        width: 95%;
+    }
+
+    .app-layout .container {
+        width: 100%;
+        height: 75vh;
+    }
+
+    .faq-sidebar {
+        width: auto;
+        min-width: 0;
+        height: auto;
+        max-height: 500px;
+    }
+}
+
+
+/* Dark Mode Button */
+
+#themeToggle {
+    padding: 10px 15px;
+    border: none;
+    border-radius: 8px;
+    background: #eef2ff;
+    color: #3730a3;
+    font-weight: 600;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+#themeToggle:hover {
+    transform: scale(1.05);
+}
+
+/* Dark Theme */
+
+body.dark-mode {
+    background: #111827;
+    color: #f9fafb;
+}
+
+body.dark-mode .container,
+body.dark-mode .faq-sidebar {
+    background: #1f2937;
+    color: #f9fafb;
+}
+
+body.dark-mode .chat-box {
+    background: #111827;
+}
+
+body.dark-mode .bot-message {
+    background: #374151;
+    color: white;
+}
+
+body.dark-mode .faq-sidebar p {
+    color: #d1d5db;
+}
+
+body.dark-mode #categoryQuestions button,
+body.dark-mode .faq-sidebar #categoryList > button {
+    background: #374151;
+    color: white;
+    border-color: #4b5563;
+}
+
+body.dark-mode input {
+    background: #374151;
+    color: white;
+    border-color: #4b5563;
+}
+
+body.dark-mode footer {
+    color: #d1d5db;
+}
+
+#themeToggle {
+    padding: 10px 15px;
+    border: none;
+    border-radius: 8px;
+    background: #4f46e5;
+    color: white;
+    font-size: 14px;
+    font-weight: 600;
+    cursor: pointer;
+    transition: 0.3s;
+    margin-left: 8px;
+}
+
+#themeToggle:hover {
+    background: #3730a3;
+    transform: translateY(-2px);
+}
+#themeToggle {
+    border-radius: 30px !important;
+    padding: 10px 20px;
+}
+
+/* Chat Message Animation */
+
+@keyframes messageSlide {
+    from {
+        opacity: 0;
+        transform: translateY(15px);
+    }
+
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+.user-message,
+.bot-message {
+    animation: messageSlide 0.4s ease-out;
+}
+
+/* Smooth Button Animation */
+
+button {
+    transition: all 0.3s ease;
+}
+
+button:hover {
+    transform: translateY(-2px);
+}
+
+/* Smooth Chat Scrolling */
+
+.chat-box {
+    scroll-behavior: smooth;
+}
+
+/* FAQ Sidebar Animation */
+
+.faq-sidebar {
+    animation: sidebarSlide 0.6s ease-out;
+}
+
+@keyframes sidebarSlide {
+    from {
+        opacity: 0;
+        transform: translateX(30px);
+    }
+
+    to {
+        opacity: 1;
+        transform: translateX(0);
+    }
+}
+
+/* Category Button Hover Animation */
+
+.faq-sidebar button {
+    transition: all 0.3s ease;
+}
+
+.faq-sidebar button:hover {
+    transform: translateX(5px);
+}
+
+/* Input Focus Animation */
+
+.input-area input {
+    transition: all 0.3s ease;
+}
+
+.input-area input:focus {
+    transform: scale(1.01);
+    outline: 2px solid #6366f1;
+}
+
+/* Typing Animation */
+
+.bot-message:has(+ .typing-indicator) {
+    opacity: 0.8;
+}
+
+.typing-indicator {
+    display: flex;
+    gap: 5px;
+    padding: 12px;
+}
+
+.typing-indicator span {
+    width: 8px;
+    height: 8px;
+    background: #6366f1;
+    border-radius: 50%;
+    animation: typingBounce 0.6s infinite alternate;
+}
+
+.typing-indicator span:nth-child(2) {
+    animation-delay: 0.2s;
+}
+
+.typing-indicator span:nth-child(3) {
+    animation-delay: 0.4s;
+}
+
+@keyframes typingBounce {
+    from {
+        transform: translateY(0);
+    }
+
+    to {
+        transform: translateY(-7px);
+    }
+}
+
+/* Typing Dots Animation */
+
+.typing-indicator {
+    display: flex !important;
+    align-items: center;
+    gap: 6px;
+    width: fit-content;
+    min-width: 65px;
+    min-height: 35px;
+}
+
+.typing-indicator span {
+    display: inline-block;
+    width: 8px;
+    height: 8px;
+    background: #6366f1;
+    border-radius: 50%;
+    animation: typingBounce 0.6s infinite alternate;
+}
+
+.typing-indicator span:nth-child(2) {
+    animation-delay: 0.2s;
+}
+
+.typing-indicator span:nth-child(3) {
+    animation-delay: 0.4s;
+}
+
+@keyframes typingBounce {
+    from {
+        transform: translateY(0);
+    }
+    to {
+        transform: translateY(-8px);
+    }
+}
+
