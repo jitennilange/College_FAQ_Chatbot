@@ -168,7 +168,9 @@ function askQuestion(question) {
 }
 
 // Clear Chat Function
+
 function clearChat() {
+    // Clear messages from screen
     chatBox.innerHTML = `
         <div class="bot-message">
             Hello! Welcome to College FAQ Chatbot.
@@ -176,6 +178,10 @@ function clearChat() {
         </div>
     `;
 
+    // Delete saved chat history
+    localStorage.removeItem("chatHistory");
+
+    // Clear input field
     userInput.value = "";
     userInput.focus();
 }
