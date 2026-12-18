@@ -11,6 +11,7 @@ app = Flask(__name__)
 
 # Download required NLTK data
 nltk.download("punkt", quiet=True)
+nltk.download("punkt_tab", quiet=True)
 nltk.download("stopwords", quiet=True)
 
 from nltk.corpus import stopwords
